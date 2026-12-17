@@ -1,63 +1,80 @@
 {
   "langue": "fr",
   "photo": true,
-  "titre": "Responsable E-commerce · SEO & GEO",
-  "accroche": "Depuis 2021, je pilote l'e-commerce B2B d'une PME industrielle : **stratégie SEO**, **SEO international**, **data**, conversion et automatisation **Python / IA**. Je relie chaque action au **chiffre d'affaires** (+33 % en 2024-2025) et je construis en interne mes outils de pilotage. Je suis de près le **GEO** et les moteurs de réponse génératifs.",
-  "chiffres": [
-    { "valeur": "+33 %", "libelle": "de CA e-commerce en 2024-2025 (+15 % en 2026)" },
-    { "valeur": "8 000 → 15 000", "libelle": "visites organiques depuis début 2026" },
-    { "valeur": "0 perte", "libelle": "de trafic à la migration PrestaShop, −20 % attendus" },
-    { "valeur": "2 mois", "libelle": "pour créer le site espagnol, 100 % en interne" }
+  "titre": "Consultante Senior SEO & GEO",
+  "presentation": [
+    "Chez HD Soudage, je pilote la stratégie SEO d’un site e-commerce B2B : audits techniques, stratégie de mots-clés, optimisation des contenus, maillage interne, indexation et amélioration du parcours client. Je crée également des outils internes de pilotage combinant GA4, Google Search Console, API du site et Excel afin d’analyser le chiffre d’affaires, les best-sellers, les abandons de panier et les opportunités de croissance.",
+    "Passionnée par les évolutions de la recherche et de l’intelligence artificielle, je m’intéresse activement au GEO, aux moteurs de réponse génératifs, à l’automatisation avec Python et à la transformation des données en recommandations business actionnables."
   ],
   "experiences": [
     {
+      "entreprise": "HD SOUDAGE",
+      "ville": "Gravelines",
       "poste": "Responsable E-commerce & Performance Digitale",
-      "entreprise": "HD Soudage, Gravelines",
-      "dates": "2021 – aujourd'hui",
-      "contexte": "PME industrielle B2B (soudage), site e-commerce PrestaShop vendu aux professionnels.",
-      "blocs": [
-        { "titre": "Stratégie SEO et croissance", "points": [
-          "**Feuille de route SEO** alignée sur les objectifs commerciaux : trafic qualifié, conversion, chiffre d'affaires.",
-          "**Audits** réguliers (crawl, indexation, structure, maillage), stratégie de **mots-clés**, optimisation des catégories et fiches produits.",
-          "CA e-commerce : **+15 %** (2022-23), **+11 %** (2023-24), **+33 %** (2024-25), **+15 %** (2026)."
-        ]},
-        { "titre": "Refonte PrestaShop (2023) et site espagnol (2026)", "points": [
-          "Migration et refonte du thème pilotées de bout en bout : UX, catalogue, tunnel de commande, **SEO dès la conception**, aucune perte de trafic.",
-          "Site espagnol créé en interne en **deux mois** : architecture, contenus, **SEO international**, transport, premières campagnes **Google Ads**."
-        ]},
-        { "titre": "Data et conversion", "points": [
-          "Outils de pilotage croisant **GA4**, **Search Console**, API du site et Excel : CA, best-sellers, abandons de panier.",
-          "Dashboards **Looker Studio** (trafic, positions, conversions, CA) ; analyse des freins à l'achat."
-        ]},
-        { "titre": "Management et automatisation", "points": [
-          "Management d'un alternant et d'une personne logistique ; pilotage de prestataires ; coordination commerce, achats, marketing.",
-          "Automatisation **Python**, **n8n**, **Make** et **IA** : analyse de données, contenus, reportings, alertes."
-        ]}
+      "dates": "2021 – Aujourd’hui",
+      "points": [
+        "Pilotage de la stratégie SEO d’un site e-commerce B2B : audit, stratégie de mots-clés, optimisation technique, contenus, maillage interne et indexation.",
+        "Définition et exécution d’une feuille de route SEO alignée avec les objectifs commerciaux : visibilité, trafic qualifié, conversion et chiffre d’affaires.",
+        "Optimisation des pages catégories, fiches produits, contenus éditoriaux et parcours d’achat afin de renforcer la visibilité organique et la conversion.",
+        "Réalisation d’audits SEO réguliers : crawl, indexation, structure du site, maillage interne, performances techniques et opportunités de croissance.",
+        "Analyse des performances avec GA4, Google Search Console, SEMrush, Ahrefs et Looker Studio.",
+        "Création de dashboards de pilotage pour suivre le trafic, les positions, les conversions, le chiffre d’affaires et les best-sellers.",
+        "Analyse des abandons de panier et des freins à l’achat afin d’identifier des axes d’amélioration du parcours client et de la conversion.",
+        "Hausse du trafic organique de 8 000 à 15 000 visites depuis le début de l’année 2026.",
+        "Croissance du chiffre d’affaires e-commerce : +15 % en 2022-2023, +11 % en 2023-2024, +33 % en 2024-2025 et +15 % en 2026.",
+        "Migration vers les dernières versions de PrestaShop et refonte du thème (2023) : pages catégories, fiches produits et tunnel de commande, sans perte de trafic alors qu’une baisse d’environ 20 % était attendue.",
+        "Création complète du site e-commerce espagnol en interne en deux mois : architecture, design, contenus, SEO international et parcours client.",
+        "Pilotage du SEO international sur le marché espagnol : stratégie de mots-clés, adaptation des contenus, indexation et coordination des parties prenantes.",
+        "Coordination avec les équipes commerciales, marketing, achats et logistique pour aligner la stratégie digitale avec les objectifs business.",
+        "Management d’un alternant et d’une personne en charge de la logistique ; pilotage de prestataires externes.",
+        "Automatisation de processus avec Python et IA : analyse de données, production de contenus, reportings, alertes et optimisation des workflows.",
+        "Veille active sur les évolutions du SEO, de la recherche générative, de l’IA et des bonnes pratiques techniques."
       ]
     },
     {
-      "poste": "Chef de projet digital & contrôle de gestion IT (alternance)",
-      "entreprise": "Lyreco, Marly",
+      "entreprise": "Lyreco",
+      "ville": "Marly",
+      "poste": "Alternance – Chef de projet digital & contrôle de gestion projets IT",
       "dates": "2018 – 2019",
       "points": [
-        "Projets de transformation digitale internationaux : budgets, rentabilité, **ROI** ; interface IT, finance et métiers."
+        "Participation à des projets de transformation digitale à l’échelle internationale.",
+        "Suivi des budgets, des coûts et de la rentabilité des projets digitaux.",
+        "Interface entre les équipes IT, finance et métiers.",
+        "Structuration du reporting financier des projets digitaux.",
+        "Vision complète du cycle de vie projet : investissement, réalisation et retour sur investissement."
       ]
     }
   ],
-  "competences": [
-    { "groupe": "SEO", "items": ["technique", "sémantique", "international", "maillage", "indexation", "netlinking", "données structurées"] },
-    { "groupe": "GEO & IA", "items": ["recherche générative", "LLM", "robots d'IA", "agents IA"] },
-    { "groupe": "E-commerce", "items": ["parcours client", "conversion / CRO", "catalogue", "Google Ads"] },
-    { "groupe": "Management", "items": ["gestion de projet transverse", "pilotage de prestataires", "accompagnement"] }
+  "projets": [
+    { "titre": "Stratégie SEO e-commerce B2B", "texte": "Pilotage de la stratégie SEO d’un site PrestaShop : audit technique, recherche de mots-clés, optimisation des pages catégories et fiches produits, amélioration du maillage interne, contenus éditoriaux et suivi de la performance." },
+    { "titre": "SEO international & lancement du site espagnol", "texte": "Création complète du site espagnol en interne : architecture, design, contenus, SEO local et parcours client. Coordination des prestataires techniques, du partenaire logistique et des équipes internes." },
+    { "titre": "Data, conversion et parcours client", "texte": "Création d’outils de suivi combinant GA4, Google Search Console, API du site et Excel afin d’analyser le chiffre d’affaires, le trafic, les best-sellers, les abandons de panier et les opportunités de conversion." },
+    { "titre": "Automatisation SEO & IA", "texte": "Automatisation de tâches avec Python et IA : analyse de données, production de contenus, reportings, alertes et optimisation des workflows. Développement de workflows avec n8n et Make." },
+    { "titre": "Transformation digitale & pilotage financier (Lyreco)", "texte": "Suivi et structuration financière des projets de transformation digitale : budgets, rentabilité, analyse des coûts et pilotage de la performance des initiatives." }
   ],
-  "outils": ["GA4", "Search Console", "GTM", "Looker Studio", "SEMrush", "Ahrefs", "Screaming Frog", "PrestaShop", "Shopify", "WooCommerce", "WordPress", "Python", "SQL", "n8n", "Make", "Excel"],
   "formation": [
-    { "diplome": "Master Management & Marketing International", "dates": "2019 – 2021", "ecole": "ULCO, Dunkerque" },
-    { "diplome": "Licence Gestion", "dates": "2015 – 2019", "ecole": "IAE Valenciennes · Erasmus à Katowice" }
+    { "ecole": "Université du Littoral Côte d’Opale (ULCO)", "ville": "Dunkerque", "diplome": "Master Management & Marketing International", "dates": "2019 – 2021" },
+    { "ecole": "IAE Valenciennes & University of Economics in Katowice", "ville": "", "diplome": "Licence Gestion", "dates": "2015 – 2019", "detail": "Erasmus" }
   ],
-  "langues": ["Français natif", "Anglais C1"],
-  "plus": [
-    "Journal SEO, GEO et IA sur mon site · FePSeM Day 2026",
-    "Guitare · randonnée · natation · astronomie"
+  "competences": [
+    { "groupe": "SEO", "items": ["SEO technique", "SEO sémantique", "SEO international", "maillage interne", "indexation", "netlinking", "audit", "crawl"] },
+    { "groupe": "SEO / GEO & IA", "items": ["Recherche générative", "GEO", "IA générative", "LLM", "automatisation", "données structurées", "veille technologique"] },
+    { "groupe": "Analytics", "items": ["GA4", "Google Search Console", "GTM", "Looker Studio", "SEMrush", "Ahrefs", "Screaming Frog", "KPI", "reporting"] },
+    { "groupe": "E-commerce", "items": ["PrestaShop", "Shopify", "WooCommerce", "WordPress", "parcours client", "conversion", "CRO"] },
+    { "groupe": "Technique", "items": ["Python", "SQL", "HTML", "CSS", "API", "scraping", "FileZilla"] },
+    { "groupe": "Automatisation", "items": ["Python", "IA", "n8n", "Make", "workflows intelligents", "agents IA"] },
+    { "groupe": "Marketing", "items": ["Emailing", "automation", "branding", "storytelling", "stratégie de contenu"] },
+    { "groupe": "Management", "items": ["Coordination d’équipes", "accompagnement", "gestion de projet transverse", "pilotage de prestataires"] },
+    { "groupe": "Soft Skills", "items": ["Analyse", "rigueur", "pédagogie", "autonomie", "polyvalence", "orientation résultats"] }
+  ],
+  "langues": [
+    { "langue": "Français", "niveau": "Natif" },
+    { "langue": "Anglais", "niveau": "C1" }
+  ],
+  "interets": [
+    { "groupe": "Tech", "items": ["IA", "automatisation", "création d’agents intelligents", "veille SEO et IA"] },
+    { "groupe": "Business", "items": ["Optimisation ROI", "performance e-commerce et pilotage de la croissance"] },
+    { "groupe": "Sport", "items": ["Randonnée", "natation", "endurance"] },
+    { "groupe": "Culture", "items": ["Musique", "lecture"] }
   ]
 }

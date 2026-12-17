@@ -5,7 +5,7 @@
 // Usage : node _cv/lettre.mjs <dossier>
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { join, resolve, dirname } from 'node:path';
-import { fileURLToPath } from 'node:url';
+import { fileURLToPath, pathToFileURL } from 'node:url';
 import { createRequire } from 'node:module';
 
 const ici = dirname(fileURLToPath(import.meta.url));
@@ -21,20 +21,22 @@ const txt = s => esc(s).replace(/ (?=[%€:;!?»])/g, '\u00a0').replace(/\*\*(.+
 const corps = reste.join('---').trim().split(/\n\s*\n/).map(p => `<p>${txt(p.trim())}</p>`).join('\n');
 
 const html = `<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Lettre — ${esc(c.nom)}</title><style>
+@font-face { font-family: "CMU Sans Serif"; src: url("${pathToFileURL(join(ici, 'polices/cmunss.ttf')).href}"); font-weight: 400; }
+@font-face { font-family: "CMU Sans Serif"; src: url("${pathToFileURL(join(ici, 'polices/cmunsx.ttf')).href}"); font-weight: 700; }
 @page { size: A4; margin: 0; }
 * { box-sizing: border-box; margin: 0; padding: 0; }
-body { width: 210mm; min-height: 297mm; padding: 14mm 21mm; color: #16181d;
-       font: 400 10pt/1.5 "Inter", "Helvetica Neue", Arial, sans-serif; }
-header { display: flex; justify-content: space-between; align-items: end; padding-bottom: 4mm; border-bottom: 1.5px solid #16181d; }
-h1 { font-size: 20pt; font-weight: 700; letter-spacing: -.02em; }
-.titre { color: #9a7b45; font-weight: 600; margin-top: 1mm; }
+body { width: 210mm; min-height: 297mm; padding: 14mm 21mm; color: #000;
+       font: 400 10.5pt/1.45 "CMU Sans Serif", sans-serif; }
+header { display: flex; justify-content: space-between; align-items: end; padding-bottom: 4mm; border-bottom: .5pt solid #000; }
+h1 { font-size: 20.74pt; font-weight: 400; }
+.titre { font-size: 12pt; margin-top: 1mm; }
 .contact { text-align: right; font-size: 8.8pt; color: #5d6370; line-height: 1.5; }
 .dest { margin: 6mm 0 0 auto; width: 70mm; }
 .date { margin-top: 4mm; text-align: right; color: #5d6370; }
-.objet { margin-top: 5mm; font-weight: 600; }
-.objet span { color: #9a7b45; }
+.objet { margin-top: 5mm; font-weight: 700; }
+.objet span { font-weight: 700; }
 main p { margin-top: 3mm; text-align: justify; hyphens: auto; }
-.signature { margin-top: 7mm; font-weight: 600; }
+.signature { margin-top: 7mm; font-weight: 700; }
 </style></head><body>
 <header><div><h1>${esc(c.nom)}</h1><p class="titre">${esc(cvj.titre || '')}</p></div>
 <address class="contact" style="font-style:normal">${[c.ville, c.telephone, c.email, c.linkedin].filter(Boolean).map(esc).join('<br>')}</address></header>
@@ -52,6 +54,7 @@ try { ({ chromium } = req('playwright')); } catch { ({ chromium } = createRequir
 const nav = await chromium.launch();
 const page = await nav.newPage();
 await page.goto('file://' + join(dossier, 'lettre.html'));
+await page.evaluate(() => document.fonts.ready);
 const h = await page.evaluate(() => document.body.scrollHeight);
 await page.pdf({ path: join(dossier, 'lettre.pdf'), format: 'A4', printBackground: true, preferCSSPageSize: true });
 await page.screenshot({ path: join(dossier, 'lettre.png'), fullPage: true });

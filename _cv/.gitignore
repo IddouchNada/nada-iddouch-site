@@ -2,6 +2,7 @@
 # ne sont jamais publiées : le dépôt est public.
 candidatures/
 contact.local.json
-exemple/apercu.png
+exemple/apercu*.png
 exemple/cv.html
 exemple/cv.pdf
+photo.local.jpg

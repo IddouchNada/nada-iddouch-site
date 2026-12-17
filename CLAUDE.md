@@ -14,17 +14,21 @@ Quand Nada envoie une offre d'emploi (texte collé, lien, PDF ou capture), ou di
 3. **Analyser l'offre** : intitulé exact, missions, compétences techniques, savoir-être,
    outils, mots-clés répétés, séniorité, langue de l'offre, secteur.
 4. **Faire la correspondance** exigence par exigence : quelle preuve du profil y répond, laquelle manque.
-5. **Écrire `cv.json`** dans le dossier, même structure que l'exemple :
+5. **Écrire `cv.json`** dans le dossier, même structure que `_cv/exemple/cv.json`. Le format est
+   **celui du CV original de Nada** (LaTeX, Computer Modern Sans, sections Présentation /
+   Expérience Professionnelle / Projets / Formation / Compétences / Langues / Centres d'intérêt,
+   puces ○, photo en haut à droite) : ne pas en changer. **Détaillé**, 2 pages acceptées.
    - langue du CV = langue de l'offre (`"langue": "en"` pour une offre en anglais, tout traduire) ;
    - `titre` : reprendre l'intitulé de l'offre s'il est honnête vis-à-vis du profil ;
-   - `accroche` (3 lignes) : reprendre le vocabulaire et les mots-clés de l'offre ;
-   - `chiffres` : les 3 ou 4 résultats les plus parlants pour ce poste ;
-   - expériences : choisir et réordonner les blocs/points selon les priorités de l'offre,
-     reformuler avec ses mots, mettre en **gras** les mots-clés qu'un recruteur ou un ATS cherche ;
-   - compétences et outils : ceux demandés d'abord ; retirer ce qui n'apporte rien au poste.
+   - `presentation` : 2 paragraphes avec le vocabulaire et les mots-clés de l'offre ;
+   - `experiences` (entreprise, ville, poste, dates, points) : 12 à 17 puces détaillées pour
+     HD Soudage, ordonnées selon les priorités de l'offre, chiffres inclus ;
+   - `projets` (titre, texte) : 4 ou 5 projets choisis pour le poste ;
+   - `competences`, `langues`, `interets` : groupes « Libellé: éléments », ceux demandés d'abord.
+   - `contact.ville` : retirer « Full remote possible » si le poste est en présentiel.
 6. **Générer** : `node _cv/generer.mjs _cv/candidatures/<dossier>` produit `cv.html`, `cv.pdf`
-   et `apercu.png`. Le CV doit tenir sur **une page** (le script réduit le texte jusqu'à 82 %,
-   puis sort en erreur : couper du contenu). Regarder `apercu.png` avant de livrer.
+   et `apercu-1.png`, `apercu-2.png`. **2 pages maximum** (le script sort en erreur au-delà).
+   Regarder les aperçus avant de livrer.
 7. **Livrer** : envoyer `cv.pdf` à Nada (SendUserFile), avec un court rapport :
    - adéquation estimée et pourquoi ;
    - mots-clés de l'offre couverts / non couverts ;
@@ -45,5 +49,6 @@ Quand Nada envoie une offre d'emploi (texte collé, lien, PDF ou capture), ou di
   `profil.md`. Ce qui est `À CONFIRMER` ne figure pas sur le CV. Reformuler, oui ; enjoliver, non.
 - Si Nada donne une information nouvelle (langue, mission, résultat), l'ajouter à `profil.md`
   et la committer : le profil s'enrichit à chaque candidature.
-- Ne jamais committer `_cv/candidatures/` ni `_cv/contact.local.json` (téléphone, données privées).
+- Ne jamais committer `_cv/candidatures/`, `_cv/contact.local.json` (téléphone, e-mail) ni
+  `_cv/photo.local.jpg` (photo du CV). S'ils manquent dans une nouvelle session, les redemander à Nada.
 - Le dossier `_cv/` commence par `_` : GitHub Pages (Jekyll) ne le publie pas sur le site.
