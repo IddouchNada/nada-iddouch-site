@@ -31,6 +31,13 @@ Quand Nada envoie une offre d'emploi (texte collé, lien, PDF ou capture), ou di
    - écarts honnêtes et comment les aborder (lettre, entretien) ;
    - questions à Nada si une info `À CONFIRMER` aurait renforcé le CV.
    Proposer ensuite une lettre de motivation et un message LinkedIn au recruteur.
+8. **Lettre et LinkedIn** (si Nada accepte) :
+   - `lettre.md` dans le dossier : en-tête `destinataire:` (`\n` pour les retours à la ligne),
+     `lieu_date:`, `objet:`, puis `---` et le corps. Accroche sur l'enjeu de l'entreprise, preuves
+     chiffrées, écarts assumés honnêtement, formule de politesse. Mêmes règles : rien d'inventé.
+   - `node _cv/lettre.mjs <dossier>` produit `lettre.pdf` (une page, sinon raccourcir) ; regarder `lettre.png`.
+   - `linkedin.md` : note d'invitation de 300 caractères maximum + message après connexion.
+   - Envoyer `lettre.pdf` et donner les messages LinkedIn dans la réponse, prêts à copier.
 
 ### Règles absolues
 

@@ -17,7 +17,7 @@ const contact = { ...lire(join(ici, 'contact.json')), ...lire(join(ici, 'contact
 
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 // **gras** autorisé dans les textes pour faire ressortir chiffres et mots-clés
-const txt = s => esc(s).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
+const txt = s => esc(s).replace(/ (?=[%€:;!?»])/g, '\u00a0').replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
 // "photo": true → photo du site ; sinon chemin relatif à la racine du dépôt
 const photo = p => {
   const f = p === true ? join(ici, '..', 'assets/img/nada-photo.png') : (isAbsolute(p) ? p : join(ici, '..', p));
