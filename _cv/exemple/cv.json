@@ -1,0 +1,59 @@
+{
+  "langue": "fr",
+  "titre": "Responsable e-commerce & SEO",
+  "accroche": "Responsable e-commerce et performance digitale depuis 2021 dans une PME industrielle B2B, je pilote les sites PrestaShop de bout en bout : **SEO**, **Google Ads**, **UX**, **data** et automatisation. J'ai mené une migration sans perte de trafic (**×3,5 visites**) et lancé un site espagnol en interne en **deux mois**.",
+  "chiffres": [
+    { "valeur": "4 000 → 14 000", "libelle": "visites après la refonte, sans la perte de −20 % attendue" },
+    { "valeur": "2 mois", "libelle": "pour créer un site e-commerce espagnol, 100 % en interne" },
+    { "valeur": "2 sites", "libelle": "pilotés en parallèle, FR et ES" },
+    { "valeur": "5 ans", "libelle": "d'e-commerce B2B industriel" }
+  ],
+  "experiences": [
+    {
+      "poste": "Responsable e-commerce et performance digitale",
+      "entreprise": "HD Soudage",
+      "dates": "2021 – aujourd'hui",
+      "contexte": "PME industrielle B2B (soudage), vente en ligne aux professionnels. Arrivée en stage, restée ensuite.",
+      "blocs": [
+        { "titre": "Refonte et migration PrestaShop (2023)", "points": [
+          "Pilotage de bout en bout et coordination de l'ensemble des intervenants.",
+          "Refonte de l'UX, de l'architecture du catalogue et du tunnel de conversion pour des acheteurs pros.",
+          "SEO intégré dès la conception : **aucune perte de trafic**, de **4 000 à 14 000 visites**, en hausse continue.",
+          "Suivi de la performance (GA4, Search Console, Looker Studio) et gestion du site ramenée en interne."
+        ]},
+        { "titre": "Lancement du site espagnol equipossoldadura.es (2026)", "points": [
+          "Création de A à Z sur PrestaShop en **deux mois**, **100 % en interne**, avec une économie importante.",
+          "UX B2B, transport vers l'Espagne et premières campagnes **Google Ads**.",
+          "Accueil et formation d'un alternant, tout en assurant le site français."
+        ]},
+        { "titre": "SEO France et international", "points": [
+          "Stratégie SEO d'une marque peu connue : intentions de recherche, contenus, maillage, cannibalisation.",
+          "Visibilité à l'étranger priorisée par pays et par langue, suivi des données de recherche automatisé."
+        ]},
+        { "titre": "Automatisation et IA", "points": [
+          "Scripts, agents et workflows (**Python**, **n8n**, **SQL**) pour fiabiliser les tâches répétitives et mieux lire les données."
+        ]}
+      ]
+    },
+    {
+      "poste": "Chef de projet digital et contrôle de gestion IT (alternance)",
+      "entreprise": "Lyreco",
+      "dates": "2018 – 2019"
+    }
+  ],
+  "competences": [
+    { "groupe": "SEO", "items": ["technique", "contenu", "intention de recherche", "migration", "international", "GEO"] },
+    { "groupe": "E-commerce", "items": ["gestion de site", "catalogue", "UX et conversion", "logistique", "lancement à l'international"] },
+    { "groupe": "Acquisition & data", "items": ["Google Ads", "suivi de la performance", "tableaux de bord", "KPI"] },
+    { "groupe": "Gestion de projet", "items": ["pilotage de bout en bout", "coordination", "priorisation", "formation d'un alternant"] }
+  ],
+  "outils": ["PrestaShop", "Shopify", "WooCommerce", "GA4", "GTM", "Looker Studio", "Search Console", "Google Ads", "Python", "n8n", "SQL", "Docker", "Excel", "Canva", "Adobe"],
+  "formation": [
+    { "diplome": "Master Management et Marketing International", "dates": "2019 – 2021", "ecole": "ULCO, Université du Littoral Côte d'Opale" },
+    { "diplome": "Licence Gestion", "dates": "2015 – 2019", "ecole": "IAE de Valenciennes · Erasmus à l'Université d'économie de Katowice" }
+  ],
+  "plus": [
+    "Journal SEO, GEO et IA publié sur mon site · FePSeM Day 2026, Lille",
+    "Guitare (autodidacte) · randonnée · astronomie"
+  ]
+}

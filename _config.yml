@@ -1,0 +1,4 @@
+# GitHub Pages : ne pas publier les fichiers de travail.
+# (_cv/ est déjà exclu car il commence par « _ ».)
+exclude:
+  - CLAUDE.md

@@ -1,0 +1,6 @@
+# Les candidatures (offres, CV générés) et les coordonnées privées
+# ne sont jamais publiées : le dépôt est public.
+candidatures/
+contact.local.json
+exemple/apercu.png
+exemple/cv.html
