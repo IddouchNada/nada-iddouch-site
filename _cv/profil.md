@@ -4,110 +4,133 @@ Source unique des faits pour chaque CV. Un CV peut **choisir, reformuler et réo
 ce qui est ici, jamais ajouter un fait, un chiffre, un outil ou un niveau qui n'y est pas.
 Ce qui est marqué `À CONFIRMER` ne va sur aucun CV tant que Nada ne l'a pas confirmé.
 
+Sources : son site (études de cas, parcours) et son CV « CV_IDDOUCH_Nada3 » (décembre 2026).
+
 ## Identité et contact
 
 - Nom : Nada Iddouch
-- Ville : Lille (région Hauts-de-France) — À CONFIRMER : ville exacte, mobilité, télétravail
-- Site : iddouchnada.github.io/nada-iddouch-site
-- LinkedIn : linkedin.com/in/nada-iddouch
-- E-mail et téléphone : dans `contact.json` (le téléphone, privé, dans `contact.local.json`, hors git)
+- Lille, France — full remote possible
+- Site : iddouchnada.github.io/nada-iddouch-site · LinkedIn : linkedin.com/in/nada-iddouch
+- E-mail et téléphone : dans `contact.local.json` (privé, hors git)
 
 ## Positionnement
 
-E-commerce · SEO · IA. Profil hybride analyse + création : formation en gestion (rapport aux
-chiffres, data), bascule vers le marketing digital, puis 5 ans à piloter seule ou presque
-l'e-commerce d'une PME industrielle B2B. Fait en interne ce que d'autres sous-traitent.
-Construit ses propres outils avec l'IA (scripts, agents, workflows).
-
-Devise : « Je peux tout apprendre, à condition d'y mettre de la passion. »
+- Intitulé réel : Responsable E-commerce & Performance Digitale (HD Soudage).
+- Positionnement qu'elle utilise : **Consultante Senior SEO & GEO**.
+- E-commerce · SEO · GEO · IA · data. Profil hybride gestion/finance + marketing digital :
+  transforme les données en recommandations business actionnables. Fait en interne ce que
+  d'autres sous-traitent ; construit ses propres outils avec l'IA.
+- Devise : « Je peux tout apprendre, à condition d'y mettre de la passion. »
 
 ## Expériences
 
-### Responsable e-commerce et performance digitale — HD Soudage
-2021 – aujourd'hui · Entreprise industrielle B2B (soudage), vente en ligne aux professionnels.
-Arrivée en stage en 2021, restée ensuite.
-Périmètre : SEO, Google Ads, UX, data, gestion des sites PrestaShop.
+### Responsable E-commerce & Performance Digitale — HD Soudage, Gravelines
+2021 – aujourd'hui · Entreprise industrielle B2B (soudage), site e-commerce PrestaShop vendu
+aux professionnels. Arrivée en stage en 2021, restée ensuite.
+
+**Résultats chiffrés**
+- Chiffre d'affaires e-commerce : **+15 % en 2022-2023, +11 % en 2023-2024, +33 % en 2024-2025,
+  +15 % en 2026**.
+- Trafic organique : **de 8 000 à 15 000 visites depuis le début de l'année 2026**.
+- Refonte/migration 2023 : aucune perte de trafic alors qu'environ −20 % était attendu ; trafic
+  passé de **4 000 à 14 000 visites (×3,5)** depuis la refonte, croissance régulière.
+  (À CONFIRMER : périmètre exact de ces deux chiffres de trafic — mensuel ? organique ou total ? —
+  pour ne pas les présenter de façon contradictoire sur un même CV.)
+
+**Stratégie SEO**
+- Pilotage de la stratégie SEO du site B2B : audit, stratégie de mots-clés, optimisation
+  technique, contenus, maillage interne, indexation.
+- Feuille de route SEO alignée sur les objectifs commerciaux : visibilité, trafic qualifié,
+  conversion, chiffre d'affaires.
+- Optimisation des pages catégories, fiches produits, contenus éditoriaux et parcours d'achat.
+- Audits SEO réguliers : crawl, indexation, structure, maillage, performances techniques.
+- Marque peu connue installée en France : catégories prioritaires, intentions de recherche,
+  contenus, maillage, cannibalisation → meilleures positions, plus d'impressions.
 
 **Refonte et migration PrestaShop (2023)**
-- A piloté la refonte de bout en bout et coordonné l'ensemble des intervenants.
-- Migration vers les dernières versions de PrestaShop d'un site e-commerce B2B industriel.
-- A retravaillé l'UX, l'architecture du catalogue et le tunnel de conversion (acheteurs pros).
-- SEO intégré dès la conception ; contenus repris selon les bonnes pratiques.
-- Suivi de la performance mis en place (GA4, Search Console, Looker Studio).
-- A ramené la gestion du site en interne.
-- **Résultat** : aucune perte de trafic alors qu'environ −20 % était attendu ; trafic passé de
-  **4 000 à 14 000 visites (×3,5)**, croissance régulière qui continue.
+- Refonte pilotée de bout en bout, coordination de l'ensemble des intervenants.
+- Migration vers les dernières versions de PrestaShop ; refonte du thème (catégories, fiches
+  produits, tunnel de commande), de l'UX et de l'architecture du catalogue.
+- SEO intégré dès la conception ; suivi de la performance mis en place ; gestion du site
+  ramenée en interne.
 
-**Création du site espagnol equipossoldadura.es (2026)**
-- Site e-commerce pour le marché espagnol créé de A à Z sur PrestaShop, **en deux mois**,
-  **100 % en interne** (économie importante par rapport à un prestataire).
-- Architecture du catalogue, UX pour acheteurs professionnels, configuration et développement.
-- A trouvé et mis en place la solution de transport vers l'Espagne.
-- A structuré et lancé les premières campagnes Google Ads.
-- Deux sites pilotés en parallèle : a continué à assurer le site français (performance, SEO,
-  campagnes, demandes du quotidien).
-- A accueilli et formé un alternant pendant le projet (management, transmission).
-- Site en ligne ; travail en cours sur le contenu en espagnol.
+**Site espagnol equipossoldadura.es (2026)**
+- Création complète en interne, en **deux mois** : architecture, design, contenus, SEO
+  international/local, parcours client. Économie importante vs un prestataire.
+- SEO international sur le marché espagnol : mots-clés, adaptation des contenus, indexation.
+- Transport vers l'Espagne trouvé et mis en place (coordination du partenaire logistique).
+- Premières campagnes Google Ads.
+- Site français assuré en parallèle (deux sites de front).
+- SEO international plus largement : opportunités priorisées par pays et langue, suivi des
+  données de recherche automatisé.
 
-**SEO : installer en France une marque peu connue**
-- Stratégie SEO et choix des catégories prioritaires.
-- Analyse des intentions de recherche, création des contenus.
-- Maillage interne, structure des pages, traitement de la cannibalisation.
-- Résultat : meilleures positions, plus d'impressions, structure plus propre.
+**Data, conversion et parcours client**
+- Outils internes de pilotage combinant GA4, Google Search Console, API du site et Excel :
+  chiffre d'affaires, trafic, best-sellers, abandons de panier, opportunités de croissance.
+- Dashboards (Looker Studio) : trafic, positions, conversions, CA, best-sellers.
+- Analyse des abandons de panier et des freins à l'achat.
+- Analyse avec GA4, Search Console, SEMrush, Ahrefs, Looker Studio.
 
-**SEO international**
-- Visibilité organique d'un site français sur d'autres marchés, priorisée par pays et langue.
-- Suivi des données de recherche automatisé ; suivi des positions dans le temps.
-- Résultat : visibilité renforcée à l'étranger, suivi reproductible.
+**Management et coordination**
+- Management d'un alternant (accueilli et formé pendant le lancement espagnol) et d'une
+  personne en charge de la logistique.
+- Pilotage de prestataires externes.
+- Coordination avec les équipes commerciales, marketing, achats et logistique.
 
 **Automatisation et IA**
-- Repère les tâches répétitives et construit scripts, micro-outils et workflows (Python, n8n, SQL).
-- Teste sur des cas réels, fait évoluer. En continu.
-- Construit ses propres outils avec l'IA (usage interne, détails confidentiels).
+- Automatisation avec Python et IA : analyse de données, production de contenus, reportings,
+  alertes, optimisation des workflows.
+- Workflows avec n8n et Make ; scripts, micro-outils, agents IA ; SQL.
+- Outils internes construits avec l'IA (détails confidentiels).
 
-### Alternance — Lyreco
-2018 – 2019 · Chef de projet digital et contrôle de gestion de projets IT.
-À CONFIRMER : missions et résultats précis.
+**Veille**
+- Veille active SEO, recherche générative, IA, bonnes pratiques techniques.
+- Journal publié sur son site (SEO technique, GEO, intention de recherche, liens, mesure).
+- FePSeM Day 2026, Lille (Fédération des Professionnels du Search Marketing) : robots d'IA,
+  robots.txt, GEO/GEA, IA en e-commerce.
+
+### Alternance — Chef de projet digital & contrôle de gestion projets IT — Lyreco, Marly
+2018 – 2019
+- Projets de transformation digitale à l'échelle internationale.
+- Suivi des budgets, des coûts et de la rentabilité des projets digitaux.
+- Interface entre les équipes IT, finance et métiers.
+- Structuration du reporting financier des projets digitaux.
+- Vision complète du cycle de vie projet : investissement, réalisation, retour sur investissement.
 
 ## Formation
 
-- 2019 – 2021 · Master Management et Marketing International — ULCO (Université du Littoral
-  Côte d'Opale). Orientation marketing digital et commerce international.
-- 2015 – 2019 · Licence Gestion — IAE de Valenciennes, avec un Erasmus à l'Université
-  d'économie de Katowice (Pologne).
+- 2019 – 2021 · Master Management & Marketing International — Université du Littoral Côte
+  d'Opale (ULCO), Dunkerque.
+- 2015 – 2019 · Licence Gestion — IAE Valenciennes, Erasmus à l'University of Economics in Katowice.
 
-## Outils
+## Compétences
 
-PrestaShop · Shopify · WooCommerce · GA4 · GTM · Looker Studio · Search Console · Google Ads ·
-Python · n8n · SQL · Docker · Excel · Canva · Adobe
-
-## Compétences (prouvées par les expériences ci-dessus)
-
-- SEO : technique, contenu, intention de recherche, maillage, cannibalisation, migration,
-  international, GEO (visibilité dans les réponses des IA, robots d'IA, robots.txt).
-- E-commerce : gestion de site, catalogue, UX, tunnel de conversion, logistique/transport,
-  lancement de site à l'international.
-- Acquisition payante : Google Ads (création et lancement de campagnes).
-- Data : suivi de la performance, tableaux de bord, KPI, lecture des données.
-- Gestion de projet : pilotage de bout en bout, coordination d'intervenants, priorisation,
-  deux projets de front.
-- Management : accueil et formation d'un alternant.
-- Automatisation / IA : scripts, agents, workflows.
+- SEO : technique, sémantique, international, maillage interne, indexation, netlinking, audit,
+  crawl, données structurées.
+- GEO & IA : recherche générative, GEO, IA générative, LLM, robots d'IA, agents IA.
+- Analytics : GA4, Google Search Console, GTM, Looker Studio, SEMrush, Ahrefs, Screaming Frog,
+  KPI, reporting.
+- E-commerce : PrestaShop, Shopify, WooCommerce, WordPress, parcours client, conversion, CRO.
+- Acquisition : Google Ads.
+- Technique : Python, SQL, HTML, CSS, API, scraping, FileZilla, Docker.
+- Automatisation : Python, IA, n8n, Make, workflows, agents IA.
+- Marketing : emailing, automation, branding, storytelling, stratégie de contenu.
+- Bureautique / design : Excel, Canva, Adobe.
+- Management : coordination d'équipes, accompagnement, gestion de projet transverse, pilotage
+  de prestataires.
+- Finance : contrôle de gestion, budgets, rentabilité, ROI (Lyreco + formation en gestion).
+- Savoir-être : analyse, rigueur, pédagogie, autonomie, polyvalence, orientation résultats.
 
 ## Langues
 
-- Français : courant — À CONFIRMER (langue maternelle ?)
-- Anglais : À CONFIRMER le niveau (le site est rédigé en anglais et en français)
-- Espagnol : À CONFIRMER (projet espagnol mené, niveau inconnu)
-- Autres : À CONFIRMER
-
-## Veille et engagement
-
-- Journal publié sur son site : SEO expliqué simplement, GEO, intention de recherche, liens,
-  mesure du SEO, SEO technique.
-- FePSeM Day 2026, Lille (Fédération des Professionnels du Search Marketing).
+- Français : natif
+- Anglais : C1
+- Espagnol : À CONFIRMER (n'apparaît pas sur son CV : ne pas l'indiquer)
 
 ## Centres d'intérêt
 
-Musique et guitare (autodidacte) · randonnée · astronomie (télescope) · voyages.
-Premier projet perso : boutique Shopify de coques de téléphone (apprendre en construisant).
+- Musique et guitare (autodidacte), lecture.
+- Randonnée, natation, endurance.
+- Astronomie (télescope), voyages.
+- IA, automatisation, création d'agents.
+- Premier projet perso : boutique Shopify de coques de téléphone (apprendre en construisant).

@@ -4,7 +4,7 @@
 // Si le CV dépasse une page, le texte est réduit par paliers (jusqu'à 82 %),
 // puis le script signale qu'il faut couper du contenu.
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
-import { join, resolve, dirname } from 'node:path';
+import { join, resolve, dirname, isAbsolute } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createRequire } from 'node:module';
 
@@ -18,6 +18,11 @@ const contact = { ...lire(join(ici, 'contact.json')), ...lire(join(ici, 'contact
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 // **gras** autorisé dans les textes pour faire ressortir chiffres et mots-clés
 const txt = s => esc(s).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
+// "photo": true → photo du site ; sinon chemin relatif à la racine du dépôt
+const photo = p => {
+  const f = p === true ? join(ici, '..', 'assets/img/nada-photo.png') : (isAbsolute(p) ? p : join(ici, '..', p));
+  return 'data:image/png;base64,' + readFileSync(f).toString('base64');
+};
 const si = (v, f) => (v && (!Array.isArray(v) || v.length)) ? f(v) : '';
 
 const L = cv.langue === 'en'
@@ -32,7 +37,8 @@ const html = `<!doctype html>
 <style>${readFileSync(join(ici, 'cv.css'), 'utf8')}</style>
 </head>
 <body>
-<header>
+<header${cv.photo ? ' class="avec-photo"' : ''}>
+  ${cv.photo ? `<img class="photo" alt="" src="${photo(cv.photo)}">` : ''}
   <div>
     <h1>${esc(contact.nom)}</h1>
     <p class="titre">${esc(cv.titre)}</p>

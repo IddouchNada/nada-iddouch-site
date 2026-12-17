@@ -1,59 +1,63 @@
 {
   "langue": "fr",
-  "titre": "Responsable e-commerce & SEO",
-  "accroche": "Responsable e-commerce et performance digitale depuis 2021 dans une PME industrielle B2B, je pilote les sites PrestaShop de bout en bout : **SEO**, **Google Ads**, **UX**, **data** et automatisation. J'ai mené une migration sans perte de trafic (**×3,5 visites**) et lancé un site espagnol en interne en **deux mois**.",
+  "photo": true,
+  "titre": "Responsable E-commerce · SEO & GEO",
+  "accroche": "Depuis 2021, je pilote l'e-commerce B2B d'une PME industrielle : **stratégie SEO**, **SEO international**, **data**, conversion et automatisation **Python / IA**. Je relie chaque action au **chiffre d'affaires** (+33 % en 2024-2025) et je construis en interne mes outils de pilotage. Je suis de près le **GEO** et les moteurs de réponse génératifs.",
   "chiffres": [
-    { "valeur": "4 000 → 14 000", "libelle": "visites après la refonte, sans la perte de −20 % attendue" },
-    { "valeur": "2 mois", "libelle": "pour créer un site e-commerce espagnol, 100 % en interne" },
-    { "valeur": "2 sites", "libelle": "pilotés en parallèle, FR et ES" },
-    { "valeur": "5 ans", "libelle": "d'e-commerce B2B industriel" }
+    { "valeur": "+33 %", "libelle": "de CA e-commerce en 2024-2025 (+15 % en 2026)" },
+    { "valeur": "8 000 → 15 000", "libelle": "visites organiques depuis début 2026" },
+    { "valeur": "0 perte", "libelle": "de trafic à la migration PrestaShop, −20 % attendus" },
+    { "valeur": "2 mois", "libelle": "pour créer le site espagnol, 100 % en interne" }
   ],
   "experiences": [
     {
-      "poste": "Responsable e-commerce et performance digitale",
-      "entreprise": "HD Soudage",
+      "poste": "Responsable E-commerce & Performance Digitale",
+      "entreprise": "HD Soudage, Gravelines",
       "dates": "2021 – aujourd'hui",
-      "contexte": "PME industrielle B2B (soudage), vente en ligne aux professionnels. Arrivée en stage, restée ensuite.",
+      "contexte": "PME industrielle B2B (soudage), site e-commerce PrestaShop vendu aux professionnels.",
       "blocs": [
-        { "titre": "Refonte et migration PrestaShop (2023)", "points": [
-          "Pilotage de bout en bout et coordination de l'ensemble des intervenants.",
-          "Refonte de l'UX, de l'architecture du catalogue et du tunnel de conversion pour des acheteurs pros.",
-          "SEO intégré dès la conception : **aucune perte de trafic**, de **4 000 à 14 000 visites**, en hausse continue.",
-          "Suivi de la performance (GA4, Search Console, Looker Studio) et gestion du site ramenée en interne."
+        { "titre": "Stratégie SEO et croissance", "points": [
+          "**Feuille de route SEO** alignée sur les objectifs commerciaux : trafic qualifié, conversion, chiffre d'affaires.",
+          "**Audits** réguliers (crawl, indexation, structure, maillage), stratégie de **mots-clés**, optimisation des catégories et fiches produits.",
+          "CA e-commerce : **+15 %** (2022-23), **+11 %** (2023-24), **+33 %** (2024-25), **+15 %** (2026)."
         ]},
-        { "titre": "Lancement du site espagnol equipossoldadura.es (2026)", "points": [
-          "Création de A à Z sur PrestaShop en **deux mois**, **100 % en interne**, avec une économie importante.",
-          "UX B2B, transport vers l'Espagne et premières campagnes **Google Ads**.",
-          "Accueil et formation d'un alternant, tout en assurant le site français."
+        { "titre": "Refonte PrestaShop (2023) et site espagnol (2026)", "points": [
+          "Migration et refonte du thème pilotées de bout en bout : UX, catalogue, tunnel de commande, **SEO dès la conception**, aucune perte de trafic.",
+          "Site espagnol créé en interne en **deux mois** : architecture, contenus, **SEO international**, transport, premières campagnes **Google Ads**."
         ]},
-        { "titre": "SEO France et international", "points": [
-          "Stratégie SEO d'une marque peu connue : intentions de recherche, contenus, maillage, cannibalisation.",
-          "Visibilité à l'étranger priorisée par pays et par langue, suivi des données de recherche automatisé."
+        { "titre": "Data et conversion", "points": [
+          "Outils de pilotage croisant **GA4**, **Search Console**, API du site et Excel : CA, best-sellers, abandons de panier.",
+          "Dashboards **Looker Studio** (trafic, positions, conversions, CA) ; analyse des freins à l'achat."
         ]},
-        { "titre": "Automatisation et IA", "points": [
-          "Scripts, agents et workflows (**Python**, **n8n**, **SQL**) pour fiabiliser les tâches répétitives et mieux lire les données."
+        { "titre": "Management et automatisation", "points": [
+          "Management d'un alternant et d'une personne logistique ; pilotage de prestataires ; coordination commerce, achats, marketing.",
+          "Automatisation **Python**, **n8n**, **Make** et **IA** : analyse de données, contenus, reportings, alertes."
         ]}
       ]
     },
     {
-      "poste": "Chef de projet digital et contrôle de gestion IT (alternance)",
-      "entreprise": "Lyreco",
-      "dates": "2018 – 2019"
+      "poste": "Chef de projet digital & contrôle de gestion IT (alternance)",
+      "entreprise": "Lyreco, Marly",
+      "dates": "2018 – 2019",
+      "points": [
+        "Projets de transformation digitale internationaux : budgets, rentabilité, **ROI** ; interface IT, finance et métiers."
+      ]
     }
   ],
   "competences": [
-    { "groupe": "SEO", "items": ["technique", "contenu", "intention de recherche", "migration", "international", "GEO"] },
-    { "groupe": "E-commerce", "items": ["gestion de site", "catalogue", "UX et conversion", "logistique", "lancement à l'international"] },
-    { "groupe": "Acquisition & data", "items": ["Google Ads", "suivi de la performance", "tableaux de bord", "KPI"] },
-    { "groupe": "Gestion de projet", "items": ["pilotage de bout en bout", "coordination", "priorisation", "formation d'un alternant"] }
+    { "groupe": "SEO", "items": ["technique", "sémantique", "international", "maillage", "indexation", "netlinking", "données structurées"] },
+    { "groupe": "GEO & IA", "items": ["recherche générative", "LLM", "robots d'IA", "agents IA"] },
+    { "groupe": "E-commerce", "items": ["parcours client", "conversion / CRO", "catalogue", "Google Ads"] },
+    { "groupe": "Management", "items": ["gestion de projet transverse", "pilotage de prestataires", "accompagnement"] }
   ],
-  "outils": ["PrestaShop", "Shopify", "WooCommerce", "GA4", "GTM", "Looker Studio", "Search Console", "Google Ads", "Python", "n8n", "SQL", "Docker", "Excel", "Canva", "Adobe"],
+  "outils": ["GA4", "Search Console", "GTM", "Looker Studio", "SEMrush", "Ahrefs", "Screaming Frog", "PrestaShop", "Shopify", "WooCommerce", "WordPress", "Python", "SQL", "n8n", "Make", "Excel"],
   "formation": [
-    { "diplome": "Master Management et Marketing International", "dates": "2019 – 2021", "ecole": "ULCO, Université du Littoral Côte d'Opale" },
-    { "diplome": "Licence Gestion", "dates": "2015 – 2019", "ecole": "IAE de Valenciennes · Erasmus à l'Université d'économie de Katowice" }
+    { "diplome": "Master Management & Marketing International", "dates": "2019 – 2021", "ecole": "ULCO, Dunkerque" },
+    { "diplome": "Licence Gestion", "dates": "2015 – 2019", "ecole": "IAE Valenciennes · Erasmus à Katowice" }
   ],
+  "langues": ["Français natif", "Anglais C1"],
   "plus": [
-    "Journal SEO, GEO et IA publié sur mon site · FePSeM Day 2026, Lille",
-    "Guitare (autodidacte) · randonnée · astronomie"
+    "Journal SEO, GEO et IA sur mon site · FePSeM Day 2026",
+    "Guitare · randonnée · natation · astronomie"
   ]
 }
