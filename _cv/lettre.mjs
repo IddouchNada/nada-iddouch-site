@@ -20,7 +20,8 @@ const esc = s => String(s ?? '').replace(/[&<>"]/g, x => ({ '&': '&amp;', '<': '
 const txt = s => esc(s).replace(/ (?=[%€:;!?»])/g, '\u00a0').replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/\\n|\n/g, '<br>');
 const corps = reste.join('---').trim().split(/\n\s*\n/).map(p => `<p>${txt(p.trim())}</p>`).join('\n');
 
-const html = `<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Lettre — ${esc(c.nom)}</title><style>
+const en = cvj.langue === 'en';
+const html = `<!doctype html><html lang="${en ? 'en' : 'fr'}"><head><meta charset="utf-8"><title>Lettre — ${esc(c.nom)}</title><style>
 @font-face { font-family: "CMU Sans Serif"; src: url("${pathToFileURL(join(ici, 'polices/cmunss.ttf')).href}"); font-weight: 400; }
 @font-face { font-family: "CMU Sans Serif"; src: url("${pathToFileURL(join(ici, 'polices/cmunsx.ttf')).href}"); font-weight: 700; }
 @page { size: A4; margin: 0; }
@@ -29,9 +30,9 @@ body { width: 210mm; min-height: 297mm; padding: 14mm 21mm; color: #000;
        font: 400 10.5pt/1.45 "CMU Sans Serif", sans-serif; }
 header { display: flex; justify-content: space-between; align-items: end; padding-bottom: 4mm; border-bottom: .5pt solid #000; }
 h1 { font-size: 20.74pt; font-weight: 400; }
-.titre { font-size: 12pt; margin-top: 1mm; }
-.contact { text-align: right; font-size: 8.8pt; color: #5d6370; line-height: 1.5; }
-.dest { margin: 6mm 0 0 auto; width: 70mm; }
+.titre { font-size: 11pt; margin-top: 1mm; }
+.contact { white-space: nowrap; flex-shrink: 0; margin-left: 6mm; text-align: right; font-size: 8.8pt; color: #5d6370; line-height: 1.5; }
+.dest { margin: 6mm 0 0 auto; width: 88mm; }
 .date { margin-top: 4mm; text-align: right; color: #5d6370; }
 .objet { margin-top: 5mm; font-weight: 700; }
 .objet span { font-weight: 700; }
@@ -42,7 +43,7 @@ main p { margin-top: 3mm; text-align: justify; hyphens: auto; }
 <address class="contact" style="font-style:normal">${[c.ville, c.telephone, c.email, c.linkedin].filter(Boolean).map(esc).join('<br>')}</address></header>
 <p class="dest">${txt(meta.destinataire || '')}</p>
 <p class="date">${esc(meta.lieu_date || '')}</p>
-<p class="objet"><span>Objet :</span> ${esc(meta.objet || '')}</p>
+<p class="objet"><span>${en ? 'Subject:' : 'Objet :'}</span> ${esc(meta.objet || '')}</p>
 <main>${corps}</main>
 <p class="signature">${esc(c.nom)}</p>
 </body></html>`;
