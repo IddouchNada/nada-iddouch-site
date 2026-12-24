@@ -125,7 +125,10 @@ aux professionnels. Arrivée en stage en 2021, restée ensuite.
 - Management : coordination d'équipes, accompagnement, gestion de projet transverse, pilotage
   de prestataires.
 - Finance : contrôle de gestion, budgets, rentabilité, ROI (Lyreco + formation en gestion).
-- Savoir-être : analyse, rigueur, pédagogie, autonomie, polyvalence, orientation résultats.
+- Savoir-être : analyse, rigueur, pédagogie, autonomie, polyvalence, orientation résultats, curiosité, apprentissage rapide
+  (dit par Nada le 24/12/2026 : « tout s'apprend, j'apprends vite, je suis curieuse ». Preuve : arrivée en
+  stage en 2021, elle pilote aujourd'hui tout l'e-commerce ; PrestaShop maîtrisé jusqu'à reprendre le site
+  en interne ; site espagnol en deux mois).
 
 ## Langues
 
