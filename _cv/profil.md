@@ -9,7 +9,7 @@ Sources : son site (études de cas, parcours) et son CV « CV_IDDOUCH_Nada3 » (
 ## Identité et contact
 
 - Nom : Nada Iddouch
-- Lille, France — full remote possible
+- Lille, France — full remote possible (adresse réelle : voir la copie privée du profil)
 - Site : iddouchnada.github.io/nada-iddouch-site · LinkedIn : linkedin.com/in/nada-iddouch
 - E-mail et téléphone : dans `contact.local.json` (privé, hors git)
 
@@ -29,13 +29,16 @@ Sources : son site (études de cas, parcours) et son CV « CV_IDDOUCH_Nada3 » (
 aux professionnels. Arrivée en stage en 2021, restée ensuite.
 
 **Résultats chiffrés**
-- Chiffre d'affaires e-commerce : **+15 % en 2022-2023, +11 % en 2023-2024, +33 % en 2024-2025,
+- Chiffre d'affaires e-commerce (source de référence ; ignorer le +36 % d'une lettre de 2024) : **+15 % en 2022-2023, +11 % en 2023-2024, +33 % en 2024-2025,
   +15 % en 2026**.
-- Trafic organique : **de 8 000 à 15 000 visites depuis le début de l'année 2026**.
+- Trafic organique **estimé (Semrush)** : **de 8 000 à 15 000 visites depuis le début de l'année 2026**.
+  Ce sont des estimations Semrush, pas des clics Search Console : toujours écrire « trafic organique
+  estimé (Semrush) ». Si un recruteur demande les chiffres Search Console, Nada les donne elle-même.
 - Refonte/migration 2023 : aucune perte de trafic alors qu'environ −20 % était attendu ; trafic
-  passé de **4 000 à 14 000 visites (×3,5)** depuis la refonte, croissance régulière.
-  (À CONFIRMER : périmètre exact de ces deux chiffres de trafic — mensuel ? organique ou total ? —
-  pour ne pas les présenter de façon contradictoire sur un même CV.)
+  passé de **4 000 à 14 000 visites (×3,5, estimation Semrush, confirmé par Nada)** depuis la
+  refonte, croissance régulière.
+  Les deux chiffres viennent de Semrush mais d'instantanés différents (14 000 contre 15 000) :
+  n'en utiliser qu'un seul par CV, de préférence 8 000 → 15 000 (le plus récent).
 
 **Stratégie SEO**
 - Pilotage de la stratégie SEO du site B2B : audit, stratégie de mots-clés, optimisation
@@ -54,7 +57,7 @@ aux professionnels. Arrivée en stage en 2021, restée ensuite.
 - SEO intégré dès la conception ; suivi de la performance mis en place ; gestion du site
   ramenée en interne.
 
-**Site espagnol equipossoldadura.es (2026)**
+**Site espagnol equipossoldadura.es (2026)** — Nada accepte de le citer par son nom (24/12/2026).
 - Création complète en interne, en **deux mois** : architecture, design, contenus, SEO
   international/local, parcours client. Économie importante vs un prestataire.
 - SEO international sur le marché espagnol : mots-clés, adaptation des contenus, indexation.
@@ -78,6 +81,9 @@ aux professionnels. Arrivée en stage en 2021, restée ensuite.
 - Coordination avec les équipes commerciales, marketing, achats et logistique.
 
 **Automatisation et IA**
+- Niveau technique, formulation validée par Nada : « Automatisation pilotée par l'IA : scripts Python
+  et requêtes SQL générés avec l'IA, testés et mis en production par moi ; workflows n8n et Make. »
+  Ne pas la présenter comme développeuse.
 - Automatisation avec Python et IA : analyse de données, production de contenus, reportings,
   alertes, optimisation des workflows.
 - Workflows avec n8n et Make ; scripts, micro-outils, agents IA ; SQL.
