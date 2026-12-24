@@ -42,6 +42,10 @@ Quand Nada envoie une offre d'emploi (texte collé, lien, PDF ou capture), ou di
    - `node _cv/lettre.mjs <dossier>` produit `lettre.pdf` (une page, sinon raccourcir) ; regarder `lettre.png`.
    - `linkedin.md` : note d'invitation de 300 caractères maximum + message après connexion.
    - Envoyer `lettre.pdf` et donner les messages LinkedIn dans la réponse, prêts à copier.
+9. **Copie sur Google Drive** : déposer chaque `cv.pdf` et `lettre.pdf` livré dans le dossier Drive
+   privé « Recherche d'emploi — CV et candidatures » (titre : « Entreprise — CV Poste (FR/EN).pdf »),
+   pour que Nada les retrouve depuis ses conversations Claude. Mettre à jour le Google Doc
+   « Profil de référence — Nada Iddouch (faits pour CV) » quand le profil change.
 
 ### Règles absolues
 
